@@ -7,9 +7,9 @@ Resets stale adi.pb that causes apple account sign-in errors
 Fixes a suspected stale Apple device authentication provisioning file associated with native macOS sign-in error `-22410` (`selected protocol key missing`). Successfully used on my MacPro5,1 running macOS Sequoia 15.8.3 with OpenCoreLegacyPatcher.
 
 ## Usage
-Open Terminal and run:
+Open Terminal, cd to the files directory and run:
 
-sudo ~/Desktop/reset-apple-account.sh
+sudo ./reset-apple-account.sh
 
 When complete, sign in through the App Store. Return to System Settings to sign in to iCloud if needed.
 
